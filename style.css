@@ -1,7 +1,13 @@
-h1{
+        h1{
             display: flex;
             justify-content: center;
             font-size: 2em;
+        }
+
+        .head{
+            background-color: #aaa;
+            color: white;
+            font-size: 3em;
         }
 
         .month-name{
@@ -32,4 +38,17 @@ h1{
         .day{
             background-color: aqua;
             font-size: 1em;
+        }
+
+        .footer {
+            margin-top: 40px;
+            padding: 15px 0;
+            text-align: center;
+            background-color: #111;
+            color: #aaa;
+            font-size: 14px;
+        }
+
+        .footer p {
+            margin: 0;
         }
